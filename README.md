@@ -45,7 +45,7 @@ Wall-to-wall AGC maps for the five study periods. Non-forest pixels (FCD < 30%) 
 
 ## FCD transitions and carbon ledger
 
-![FCD alluvial diagram](FIGURAS/fig_fcd_alluvial_rbca.png)
+![FCD alluvial diagram](FIGURAS/fig_fcd_alluvial_rbca.tif)
 
 ![AGC ledger](FIGURAS/fig_agc_ledger_rbca.png)
 
